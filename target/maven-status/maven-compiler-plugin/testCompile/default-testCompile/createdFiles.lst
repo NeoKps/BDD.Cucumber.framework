@@ -1,0 +1,6 @@
+stepdefinitions\LoginSteps.class
+pages\LoginPage.class
+stepdefinitions\Hooks.class
+utils\DriverFactory.class
+runners\TestRunner.class
+utils\ConfigReader.class
